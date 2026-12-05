@@ -29,7 +29,18 @@ The goal is simple: **catch bad ideas before they cost you weeks of engineering 
 
 Every team has shipped a feature that should have been killed in the planning phase. The post-mortem always reveals the same thing: nobody asked the hard questions early enough.
 
-CEO Review forces those hard questions upfront. It applies real strategy frameworks — Hamilton Helmer's 7 Powers, Porter's Five Forces, TAM/SAM/SOM, Blue Ocean, JTBD — and demands specific metrics, not hand-waving. The tone is assertive and critical, but fundamentally wants you to succeed. Think of it as a co-founder who has been through this before and won't let you waste time on the wrong thing.
+It rarely happens because people are careless. It happens because momentum takes over. A feature idea sounds good in a meeting, someone sketches a spec, engineers start estimating, and suddenly the question shifts from *"should we build this?"* to *"how fast can we ship it?"* The people closest to the idea are often the least likely to challenge it, and the people who would challenge it (an experienced CEO, a skeptical investor, a seasoned product leader) usually aren't in the room until it's too late.
+
+The cost of skipping that conversation is real:
+
+- **Wasted engineering time.** Weeks or months spent building something users don't need, won't find, or won't pay for.
+- **Opportunity cost.** Every feature you build is a feature you didn't build. Saying yes to the wrong thing means saying no to the right one.
+- **Product bloat.** Features that underperform rarely get removed. They pile up, adding maintenance burden and making the product harder to use.
+- **False confidence.** Without clear success metrics and kill criteria, it's impossible to tell whether a launch actually worked.
+
+CEO Review forces those hard questions upfront, before any code is written. Instead of generic feedback, it applies proven strategy frameworks (Hamilton Helmer's 7 Powers, Porter's Five Forces, TAM/SAM/SOM, Blue Ocean Strategy, and Jobs-to-be-Done) and evaluates your idea across six dimensions: strategic fit, market opportunity, defensibility, distribution, unit economics, and risk. It researches real competitors on the web, demands specific numbers instead of hand-waving, and calls out vague answers as risks rather than letting them slide.
+
+The tone is assertive and critical, but fundamentally on your side. Think of it as a co-founder who has been through this before and won't let you waste time on the wrong thing. You walk away with either a stronger case for building, a clear list of what to validate first, or the confidence to kill the idea and move on to something better.
 
 ## Installation
 
